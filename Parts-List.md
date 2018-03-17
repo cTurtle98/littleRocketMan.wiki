@@ -15,3 +15,7 @@ these are the parts used for this project
     * one of the cheapest sensor packages adafruit sells that would be interesting data for rockets
     * [Buy on Adafruit](https://www.adafruit.com/product/1893)
 
+* SanDisk Ultra 32GB microSDHC UHS-I Card
+    * max size that still works with fat32 (arduino SD library does not work with exfat)
+    * good fast card that can probably handle a write every 10 miliseconds
+    * [Buy on Amazon](http://a.co/h2Oo6sv)
