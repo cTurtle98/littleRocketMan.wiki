@@ -22,10 +22,10 @@ these are the parts used for this project
 
 * ESP8266 esp-05 serial wifi board
     * for accessing the serial console of the feather over wifi
-    * flashed with custom firmware: [ESP-Link](github.com/jeelabs/esp-link)
+    * flashed with custom firmware: [ESP-Link](github.com/jeelabs/esp-link) (you need a usb to TTL adapter to flash this)
     * [Buy on Ebay](www.ebay.com/sch/i.html?&_nkw=esp8266+esp-05)
 
 * U.FL wifi antenna 2.4ghz
     * for esp-05 (required as board has no internal antenna)
-    * most kits come with 2 but you only need one so if your making multiple tracking systems get half as many of these
+    * most kits come with 2 but you only need one so if your making multiple littleRocketMan's get half as many of these
     * [Buy on Ebay](www.ebay.com/sch/i.html?_nkw=u.fl+wifi+antenna+-sma)
