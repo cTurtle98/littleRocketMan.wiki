@@ -22,7 +22,7 @@ these are the parts used for this project
 
 * ESP8266 esp-05 serial wifi board
     * for accessing the serial console of the feather over wifi
-    * flashed with custom firmware: [ESP-Link](github.com/jeelabs/esp-link) (you need a usb to TTL adapter to flash this)
+    * flashed with custom firmware: [ESP-Link](https://github.com/jeelabs/esp-link) (you need a usb to TTL adapter to flash this)
     * [Buy on Ebay](https://www.ebay.com/sch/i.html?&_nkw=esp8266+esp-05) ~$3
 
 * U.FL wifi antenna 2.4ghz
