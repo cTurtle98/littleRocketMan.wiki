@@ -19,3 +19,8 @@ these are the parts used for this project
     * max size that still works with fat32 (arduino SD library does not work with exfat)
     * good fast card that can probably handle a write every 10 miliseconds
     * [Buy on Amazon](http://a.co/h2Oo6sv)
+
+* ESP8266 esp-05 serial wifi board
+    * for accessing the serial console of the feather over wifi
+    * flashed with custom firmware: [ESP-Link](github.com/jeelabs/esp-link)
+    * [Buy on Ebay](www.ebay.com/sch/i.html?&_nkw=esp8266+esp-05)
